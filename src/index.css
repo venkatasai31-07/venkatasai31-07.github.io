@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  background-color: #E5E8CE;
+  font-family: 'Kanit', sans-serif;
+  scroll-behavior: smooth;
+  color: #253324;
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #5F7C5C 0%, #789575 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
